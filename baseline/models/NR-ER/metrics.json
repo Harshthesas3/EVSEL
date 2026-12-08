@@ -1,0 +1,197 @@
+{
+  "assay": "NR-ER",
+  "label_definition": "Tox21 NR-ER (estrogen receptor) in-vitro assay activity",
+  "selection_rule": "highest validation average precision; tie-break by validation balanced accuracy",
+  "threshold_rule": "maximise balanced accuracy on the validation split",
+  "train_scale_pos_weight": 7.60075329566855,
+  "splits": {
+    "train": {
+      "n": 4567,
+      "pos": 531,
+      "neg": 4036
+    },
+    "validation": {
+      "n": 708,
+      "pos": 120,
+      "neg": 588
+    },
+    "test": {
+      "n": 720,
+      "pos": 114,
+      "neg": 606
+    }
+  },
+  "models": {
+    "logreg": {
+      "train": {
+        "threshold": 0.3629417990179497,
+        "n": 4567,
+        "n_positive": 531,
+        "n_negative": 4036,
+        "average_precision": 0.8661868945582438,
+        "roc_auc": 0.9825639396094286,
+        "balanced_accuracy": 0.91900368435493,
+        "f1": 0.6248520710059171,
+        "precision": 0.455565142364107,
+        "recall": 0.9943502824858758,
+        "confusion_matrix": {
+          "tn": 3405,
+          "fp": 631,
+          "fn": 3,
+          "tp": 528
+        }
+      },
+      "validation": {
+        "threshold": 0.3629417990179497,
+        "n": 708,
+        "n_positive": 120,
+        "n_negative": 588,
+        "average_precision": 0.4449026733790579,
+        "roc_auc": 0.6735402494331065,
+        "balanced_accuracy": 0.6602891156462585,
+        "f1": 0.4126984126984127,
+        "precision": 0.3333333333333333,
+        "recall": 0.5416666666666666,
+        "confusion_matrix": {
+          "tn": 458,
+          "fp": 130,
+          "fn": 55,
+          "tp": 65
+        }
+      },
+      "test": {
+        "threshold": 0.3629417990179497,
+        "n": 720,
+        "n_positive": 114,
+        "n_negative": 606,
+        "average_precision": 0.31675351323399153,
+        "roc_auc": 0.7003647733194371,
+        "balanced_accuracy": 0.6188553065832899,
+        "f1": 0.34726688102893893,
+        "precision": 0.27411167512690354,
+        "recall": 0.47368421052631576,
+        "confusion_matrix": {
+          "tn": 463,
+          "fp": 143,
+          "fn": 60,
+          "tp": 54
+        }
+      }
+    },
+    "random_forest": {
+      "train": {
+        "threshold": 0.14204471910379046,
+        "n": 4567,
+        "n_positive": 531,
+        "n_negative": 4036,
+        "average_precision": 0.9953730983807633,
+        "roc_auc": 0.9996157464178327,
+        "balanced_accuracy": 0.985009910802775,
+        "f1": 0.8977176669484361,
+        "precision": 0.8144171779141104,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 3915,
+          "fp": 121,
+          "fn": 0,
+          "tp": 531
+        }
+      },
+      "validation": {
+        "threshold": 0.14204471910379046,
+        "n": 708,
+        "n_positive": 120,
+        "n_negative": 588,
+        "average_precision": 0.5278243544535326,
+        "roc_auc": 0.7522321428571429,
+        "balanced_accuracy": 0.6887755102040816,
+        "f1": 0.43243243243243246,
+        "precision": 0.32,
+        "recall": 0.6666666666666666,
+        "confusion_matrix": {
+          "tn": 418,
+          "fp": 170,
+          "fn": 40,
+          "tp": 80
+        }
+      },
+      "test": {
+        "threshold": 0.14204471910379046,
+        "n": 720,
+        "n_positive": 114,
+        "n_negative": 606,
+        "average_precision": 0.45927374344018657,
+        "roc_auc": 0.7458818250246076,
+        "balanced_accuracy": 0.6730067743616467,
+        "f1": 0.3968253968253968,
+        "precision": 0.2840909090909091,
+        "recall": 0.6578947368421053,
+        "confusion_matrix": {
+          "tn": 417,
+          "fp": 189,
+          "fn": 39,
+          "tp": 75
+        }
+      }
+    },
+    "xgboost": {
+      "train": {
+        "threshold": 0.3787975013256073,
+        "n": 4567,
+        "n_positive": 531,
+        "n_negative": 4036,
+        "average_precision": 0.922399906479079,
+        "roc_auc": 0.9885869453636666,
+        "balanced_accuracy": 0.9340681978950276,
+        "f1": 0.6708941027266963,
+        "precision": 0.505736137667304,
+        "recall": 0.9962335216572504,
+        "confusion_matrix": {
+          "tn": 3519,
+          "fp": 517,
+          "fn": 2,
+          "tp": 529
+        }
+      },
+      "validation": {
+        "threshold": 0.3787975013256073,
+        "n": 708,
+        "n_positive": 120,
+        "n_negative": 588,
+        "average_precision": 0.5402175633646585,
+        "roc_auc": 0.7154761904761904,
+        "balanced_accuracy": 0.6946428571428571,
+        "f1": 0.45806451612903226,
+        "precision": 0.3736842105263158,
+        "recall": 0.5916666666666667,
+        "confusion_matrix": {
+          "tn": 469,
+          "fp": 119,
+          "fn": 49,
+          "tp": 71
+        }
+      },
+      "test": {
+        "threshold": 0.3787975013256073,
+        "n": 720,
+        "n_positive": 114,
+        "n_negative": 606,
+        "average_precision": 0.4705487345084979,
+        "roc_auc": 0.7491170169648543,
+        "balanced_accuracy": 0.6994962654160153,
+        "f1": 0.44805194805194803,
+        "precision": 0.3556701030927835,
+        "recall": 0.6052631578947368,
+        "confusion_matrix": {
+          "tn": 481,
+          "fp": 125,
+          "fn": 45,
+          "tp": 69
+        }
+      }
+    }
+  },
+  "selected_model": "xgboost",
+  "selected_threshold": 0.3787975013256073,
+  "shap_model": "xgboost"
+}

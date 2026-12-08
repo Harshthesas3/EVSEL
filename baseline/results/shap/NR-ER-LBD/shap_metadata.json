@@ -1,0 +1,7 @@
+{
+  "assay": "NR-ER-LBD",
+  "model": "random_forest",
+  "n_background_and_explained_samples": 120,
+  "feature_count": 2053,
+  "note": "SHAP values are model feature attributions for the fitted tree model. They are not causal effects, toxicophore proof, or a safe-exposure estimate."
+}

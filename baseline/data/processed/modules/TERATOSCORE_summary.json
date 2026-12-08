@@ -1,0 +1,39 @@
+{
+  "endpoint": "TERATOSCORE",
+  "kind": "binary",
+  "input_rows": 703,
+  "invalid_smiles_rows": 0,
+  "unique_compounds": 695,
+  "duplicate_rows_removed": 8,
+  "duplicate_groups_with_conflicting_labels": 1,
+  "scaffold_count": 320,
+  "split_seed": 42,
+  "min_positives_any_split": 63,
+  "min_negatives_any_split": 22,
+  "min_compounds_any_split": -1,
+  "split_counts": {
+    "train": {
+      "compounds": 506,
+      "scaffolds": 187,
+      "positive": 342,
+      "negative": 164
+    },
+    "validation": {
+      "compounds": 95,
+      "scaffolds": 62,
+      "positive": 63,
+      "negative": 32
+    },
+    "test": {
+      "compounds": 94,
+      "scaffolds": 71,
+      "positive": 72,
+      "negative": 22
+    }
+  },
+  "split_scaffold_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  }
+}

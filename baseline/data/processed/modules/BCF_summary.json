@@ -1,0 +1,42 @@
+{
+  "endpoint": "BCF",
+  "kind": "regression",
+  "input_rows": 625,
+  "invalid_smiles_rows": 0,
+  "unique_compounds": 624,
+  "duplicate_rows_removed": 1,
+  "duplicate_groups_with_conflicting_labels": 0,
+  "scaffold_count": 123,
+  "split_seed": 42,
+  "min_positives_any_split": -1,
+  "min_negatives_any_split": -1,
+  "min_compounds_any_split": 87,
+  "split_counts": {
+    "train": {
+      "compounds": 408,
+      "scaffolds": 59,
+      "label_min": -0.35,
+      "label_max": 5.97,
+      "label_mean": 2.0098366013071893
+    },
+    "validation": {
+      "compounds": 87,
+      "scaffolds": 37,
+      "label_min": 0.26,
+      "label_max": 6.43,
+      "label_mean": 3.033908045977011
+    },
+    "test": {
+      "compounds": 129,
+      "scaffolds": 27,
+      "label_min": -0.3,
+      "label_max": 3.82,
+      "label_mean": 1.2880620155038758
+    }
+  },
+  "split_scaffold_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  }
+}

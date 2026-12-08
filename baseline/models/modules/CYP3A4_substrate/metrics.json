@@ -1,0 +1,197 @@
+{
+  "endpoint": "CYP3A4_substrate",
+  "label_definition": "CYP3A4 substrate (Carbon-Mangels et al., binary)",
+  "task": "binary",
+  "selection_rule": "highest validation average precision; tie-break balanced accuracy",
+  "threshold_rule": "maximise balanced accuracy on validation split",
+  "splits": {
+    "train": {
+      "n": 465,
+      "pos": 259,
+      "neg": 206
+    },
+    "validation": {
+      "n": 100,
+      "pos": 53,
+      "neg": 47
+    },
+    "test": {
+      "n": 102,
+      "pos": 42,
+      "neg": 60
+    }
+  },
+  "models": {
+    "logreg": {
+      "train": {
+        "threshold": 0.621390383610507,
+        "n": 465,
+        "n_positive": 259,
+        "n_negative": 206,
+        "average_precision": 0.9998249700050876,
+        "roc_auc": 0.9997844585223227,
+        "balanced_accuracy": 0.9845559845559846,
+        "f1": 0.984313725490196,
+        "precision": 1.0,
+        "recall": 0.9691119691119691,
+        "confusion_matrix": {
+          "tn": 206,
+          "fp": 0,
+          "fn": 8,
+          "tp": 251
+        }
+      },
+      "validation": {
+        "threshold": 0.621390383610507,
+        "n": 100,
+        "n_positive": 53,
+        "n_negative": 47,
+        "average_precision": 0.6203791973440326,
+        "roc_auc": 0.5949417904456041,
+        "balanced_accuracy": 0.6386993175431553,
+        "f1": 0.660377358490566,
+        "precision": 0.660377358490566,
+        "recall": 0.660377358490566,
+        "confusion_matrix": {
+          "tn": 29,
+          "fp": 18,
+          "fn": 18,
+          "tp": 35
+        }
+      },
+      "test": {
+        "threshold": 0.621390383610507,
+        "n": 102,
+        "n_positive": 42,
+        "n_negative": 60,
+        "average_precision": 0.5901672629249989,
+        "roc_auc": 0.6158730158730159,
+        "balanced_accuracy": 0.5654761904761905,
+        "f1": 0.4383561643835616,
+        "precision": 0.5161290322580645,
+        "recall": 0.38095238095238093,
+        "confusion_matrix": {
+          "tn": 45,
+          "fp": 15,
+          "fn": 26,
+          "tp": 16
+        }
+      }
+    },
+    "random_forest": {
+      "train": {
+        "threshold": 0.45859327217125384,
+        "n": 465,
+        "n_positive": 259,
+        "n_negative": 206,
+        "average_precision": 0.9999851499851499,
+        "roc_auc": 0.9999906286314053,
+        "balanced_accuracy": 0.9975728155339806,
+        "f1": 0.9980732177263969,
+        "precision": 0.9961538461538462,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 205,
+          "fp": 1,
+          "fn": 0,
+          "tp": 259
+        }
+      },
+      "validation": {
+        "threshold": 0.45859327217125384,
+        "n": 100,
+        "n_positive": 53,
+        "n_negative": 47,
+        "average_precision": 0.6345830897356697,
+        "roc_auc": 0.6294660778803693,
+        "balanced_accuracy": 0.6433159373745484,
+        "f1": 0.6956521739130435,
+        "precision": 0.6451612903225806,
+        "recall": 0.7547169811320755,
+        "confusion_matrix": {
+          "tn": 25,
+          "fp": 22,
+          "fn": 13,
+          "tp": 40
+        }
+      },
+      "test": {
+        "threshold": 0.45859327217125384,
+        "n": 102,
+        "n_positive": 42,
+        "n_negative": 60,
+        "average_precision": 0.6159238199842713,
+        "roc_auc": 0.6863095238095238,
+        "balanced_accuracy": 0.6464285714285715,
+        "f1": 0.6,
+        "precision": 0.5625,
+        "recall": 0.6428571428571429,
+        "confusion_matrix": {
+          "tn": 39,
+          "fp": 21,
+          "fn": 15,
+          "tp": 27
+        }
+      }
+    },
+    "xgboost": {
+      "train": {
+        "threshold": 0.232282355427742,
+        "n": 465,
+        "n_positive": 259,
+        "n_negative": 206,
+        "average_precision": 0.99998514998515,
+        "roc_auc": 0.9999906286314053,
+        "balanced_accuracy": 0.9805825242718447,
+        "f1": 0.9847908745247148,
+        "precision": 0.9700374531835206,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 198,
+          "fp": 8,
+          "fn": 0,
+          "tp": 259
+        }
+      },
+      "validation": {
+        "threshold": 0.232282355427742,
+        "n": 100,
+        "n_positive": 53,
+        "n_negative": 47,
+        "average_precision": 0.6526074878908052,
+        "roc_auc": 0.6354877559213167,
+        "balanced_accuracy": 0.6148133279807306,
+        "f1": 0.7131782945736435,
+        "precision": 0.6052631578947368,
+        "recall": 0.8679245283018868,
+        "confusion_matrix": {
+          "tn": 17,
+          "fp": 30,
+          "fn": 7,
+          "tp": 46
+        }
+      },
+      "test": {
+        "threshold": 0.232282355427742,
+        "n": 102,
+        "n_positive": 42,
+        "n_negative": 60,
+        "average_precision": 0.5807333116054814,
+        "roc_auc": 0.6404761904761904,
+        "balanced_accuracy": 0.5952380952380952,
+        "f1": 0.5742574257425742,
+        "precision": 0.4915254237288136,
+        "recall": 0.6904761904761905,
+        "confusion_matrix": {
+          "tn": 30,
+          "fp": 30,
+          "fn": 13,
+          "tp": 29
+        }
+      }
+    }
+  },
+  "selected_model": "xgboost",
+  "selected_threshold": 0.232282355427742,
+  "shap_model": "xgboost"
+}

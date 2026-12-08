@@ -1,0 +1,197 @@
+{
+  "endpoint": "PR",
+  "label_definition": "ToxCast NVS_NR_hPR human progesterone-receptor binding (binary hit)",
+  "task": "binary",
+  "selection_rule": "highest validation average precision; tie-break balanced accuracy",
+  "threshold_rule": "maximise balanced accuracy on validation split",
+  "splits": {
+    "train": {
+      "n": 178,
+      "pos": 63,
+      "neg": 115
+    },
+    "validation": {
+      "n": 62,
+      "pos": 13,
+      "neg": 49
+    },
+    "test": {
+      "n": 39,
+      "pos": 10,
+      "neg": 29
+    }
+  },
+  "models": {
+    "logreg": {
+      "train": {
+        "threshold": 0.5,
+        "n": 178,
+        "n_positive": 63,
+        "n_negative": 115,
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 115,
+          "fp": 0,
+          "fn": 0,
+          "tp": 63
+        }
+      },
+      "validation": {
+        "threshold": 0.5,
+        "n": 62,
+        "n_positive": 13,
+        "n_negative": 49,
+        "average_precision": 0.7369362395029424,
+        "roc_auc": 0.8618524332810047,
+        "balanced_accuracy": 0.8618524332810047,
+        "f1": 0.7333333333333333,
+        "precision": 0.6470588235294118,
+        "recall": 0.8461538461538461,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 6,
+          "fn": 2,
+          "tp": 11
+        }
+      },
+      "test": {
+        "threshold": 0.5,
+        "n": 39,
+        "n_positive": 10,
+        "n_negative": 29,
+        "average_precision": 0.3003378525069701,
+        "roc_auc": 0.5517241379310345,
+        "balanced_accuracy": 0.5448275862068965,
+        "f1": 0.34782608695652173,
+        "precision": 0.3076923076923077,
+        "recall": 0.4,
+        "confusion_matrix": {
+          "tn": 20,
+          "fp": 9,
+          "fn": 6,
+          "tp": 4
+        }
+      }
+    },
+    "random_forest": {
+      "train": {
+        "threshold": 0.38,
+        "n": 178,
+        "n_positive": 63,
+        "n_negative": 115,
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 115,
+          "fp": 0,
+          "fn": 0,
+          "tp": 63
+        }
+      },
+      "validation": {
+        "threshold": 0.38,
+        "n": 62,
+        "n_positive": 13,
+        "n_negative": 49,
+        "average_precision": 0.7183568633696511,
+        "roc_auc": 0.8995290423861853,
+        "balanced_accuracy": 0.8618524332810047,
+        "f1": 0.7333333333333333,
+        "precision": 0.6470588235294118,
+        "recall": 0.8461538461538461,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 6,
+          "fn": 2,
+          "tp": 11
+        }
+      },
+      "test": {
+        "threshold": 0.38,
+        "n": 39,
+        "n_positive": 10,
+        "n_negative": 29,
+        "average_precision": 0.40879677090777655,
+        "roc_auc": 0.6344827586206896,
+        "balanced_accuracy": 0.6103448275862069,
+        "f1": 0.4444444444444444,
+        "precision": 0.35294117647058826,
+        "recall": 0.6,
+        "confusion_matrix": {
+          "tn": 18,
+          "fp": 11,
+          "fn": 4,
+          "tp": 6
+        }
+      }
+    },
+    "xgboost": {
+      "train": {
+        "threshold": 0.5,
+        "n": 178,
+        "n_positive": 63,
+        "n_negative": 115,
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 115,
+          "fp": 0,
+          "fn": 0,
+          "tp": 63
+        }
+      },
+      "validation": {
+        "threshold": 0.5,
+        "n": 62,
+        "n_positive": 13,
+        "n_negative": 49,
+        "average_precision": 0.6679268999921173,
+        "roc_auc": 0.8178963893249608,
+        "balanced_accuracy": 0.7849293563579278,
+        "f1": 0.6428571428571429,
+        "precision": 0.6,
+        "recall": 0.6923076923076923,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 6,
+          "fn": 4,
+          "tp": 9
+        }
+      },
+      "test": {
+        "threshold": 0.5,
+        "n": 39,
+        "n_positive": 10,
+        "n_negative": 29,
+        "average_precision": 0.4804943316522263,
+        "roc_auc": 0.5758620689655173,
+        "balanced_accuracy": 0.49310344827586206,
+        "f1": 0.3076923076923077,
+        "precision": 0.25,
+        "recall": 0.4,
+        "confusion_matrix": {
+          "tn": 17,
+          "fp": 12,
+          "fn": 6,
+          "tp": 4
+        }
+      }
+    }
+  },
+  "selected_model": "logreg",
+  "selected_threshold": 0.5,
+  "shap_model": "random_forest"
+}

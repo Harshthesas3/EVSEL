@@ -1,0 +1,39 @@
+{
+  "endpoint": "CYP3A4_substrate",
+  "kind": "binary",
+  "input_rows": 670,
+  "invalid_smiles_rows": 0,
+  "unique_compounds": 667,
+  "duplicate_rows_removed": 3,
+  "duplicate_groups_with_conflicting_labels": 0,
+  "scaffold_count": 453,
+  "split_seed": 42,
+  "min_positives_any_split": 42,
+  "min_negatives_any_split": 47,
+  "min_compounds_any_split": -1,
+  "split_counts": {
+    "train": {
+      "compounds": 465,
+      "scaffolds": 337,
+      "positive": 259,
+      "negative": 206
+    },
+    "validation": {
+      "compounds": 100,
+      "scaffolds": 83,
+      "positive": 53,
+      "negative": 47
+    },
+    "test": {
+      "compounds": 102,
+      "scaffolds": 33,
+      "positive": 42,
+      "negative": 60
+    }
+  },
+  "split_scaffold_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  }
+}

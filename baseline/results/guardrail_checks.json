@@ -1,0 +1,12 @@
+{
+  "core": {
+    "invalid_smiles_yields_nan": true,
+    "invalid_smiles_marked_invalid": true
+  },
+  "module": {
+    "checked": true,
+    "endpoint": "PR",
+    "invalid_smiles_yields_nan": true,
+    "invalid_smiles_marked_invalid": true
+  }
+}

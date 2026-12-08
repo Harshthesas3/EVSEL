@@ -1,0 +1,197 @@
+{
+  "assay": "NR-Aromatase",
+  "label_definition": "Tox21 NR-Aromatase in-vitro assay activity",
+  "selection_rule": "highest validation average precision; tie-break by validation balanced accuracy",
+  "threshold_rule": "maximise balanced accuracy on the validation split",
+  "train_scale_pos_weight": 22.697802197802197,
+  "splits": {
+    "train": {
+      "n": 4313,
+      "pos": 182,
+      "neg": 4131
+    },
+    "validation": {
+      "n": 666,
+      "pos": 55,
+      "neg": 611
+    },
+    "test": {
+      "n": 648,
+      "pos": 46,
+      "neg": 602
+    }
+  },
+  "models": {
+    "logreg": {
+      "train": {
+        "threshold": 0.3715640426230348,
+        "n": 4313,
+        "n_positive": 182,
+        "n_negative": 4131,
+        "average_precision": 0.9872663891545237,
+        "roc_auc": 0.9994360517236334,
+        "balanced_accuracy": 0.9848704914064391,
+        "f1": 0.7443762781186094,
+        "precision": 0.5928338762214984,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 4006,
+          "fp": 125,
+          "fn": 0,
+          "tp": 182
+        }
+      },
+      "validation": {
+        "threshold": 0.3715640426230348,
+        "n": 666,
+        "n_positive": 55,
+        "n_negative": 611,
+        "average_precision": 0.1641444772579672,
+        "roc_auc": 0.6501115905371224,
+        "balanced_accuracy": 0.6213509894360958,
+        "f1": 0.2608695652173913,
+        "precision": 0.19811320754716982,
+        "recall": 0.38181818181818183,
+        "confusion_matrix": {
+          "tn": 526,
+          "fp": 85,
+          "fn": 34,
+          "tp": 21
+        }
+      },
+      "test": {
+        "threshold": 0.3715640426230348,
+        "n": 648,
+        "n_positive": 46,
+        "n_negative": 602,
+        "average_precision": 0.19969242625813916,
+        "roc_auc": 0.7791058789542107,
+        "balanced_accuracy": 0.6216596851076123,
+        "f1": 0.2446043165467626,
+        "precision": 0.1827956989247312,
+        "recall": 0.3695652173913043,
+        "confusion_matrix": {
+          "tn": 526,
+          "fp": 76,
+          "fn": 29,
+          "tp": 17
+        }
+      }
+    },
+    "random_forest": {
+      "train": {
+        "threshold": 0.1275,
+        "n": 4313,
+        "n_positive": 182,
+        "n_negative": 4131,
+        "average_precision": 0.9976317195604798,
+        "roc_auc": 0.999906895331732,
+        "balanced_accuracy": 0.9968530622125393,
+        "f1": 0.9333333333333333,
+        "precision": 0.875,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 4105,
+          "fp": 26,
+          "fn": 0,
+          "tp": 182
+        }
+      },
+      "validation": {
+        "threshold": 0.1275,
+        "n": 666,
+        "n_positive": 55,
+        "n_negative": 611,
+        "average_precision": 0.37607319838809744,
+        "roc_auc": 0.7851361404552893,
+        "balanced_accuracy": 0.7212617170063979,
+        "f1": 0.3875,
+        "precision": 0.29523809523809524,
+        "recall": 0.5636363636363636,
+        "confusion_matrix": {
+          "tn": 537,
+          "fp": 74,
+          "fn": 24,
+          "tp": 31
+        }
+      },
+      "test": {
+        "threshold": 0.1275,
+        "n": 648,
+        "n_positive": 46,
+        "n_negative": 602,
+        "average_precision": 0.3285563600128977,
+        "roc_auc": 0.8248952766141845,
+        "balanced_accuracy": 0.7311136790408782,
+        "f1": 0.3880597014925373,
+        "precision": 0.29545454545454547,
+        "recall": 0.5652173913043478,
+        "confusion_matrix": {
+          "tn": 540,
+          "fp": 62,
+          "fn": 20,
+          "tp": 26
+        }
+      }
+    },
+    "xgboost": {
+      "train": {
+        "threshold": 0.3864152431488037,
+        "n": 4313,
+        "n_positive": 182,
+        "n_negative": 4131,
+        "average_precision": 0.9986639046984331,
+        "roc_auc": 0.9999454672657286,
+        "balanced_accuracy": 0.9883805374001453,
+        "f1": 0.7913043478260869,
+        "precision": 0.6546762589928058,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 4035,
+          "fp": 96,
+          "fn": 0,
+          "tp": 182
+        }
+      },
+      "validation": {
+        "threshold": 0.3864152431488037,
+        "n": 666,
+        "n_positive": 55,
+        "n_negative": 611,
+        "average_precision": 0.29807209614478736,
+        "roc_auc": 0.7376283291176908,
+        "balanced_accuracy": 0.66744532063681,
+        "f1": 0.3404255319148936,
+        "precision": 0.27906976744186046,
+        "recall": 0.43636363636363634,
+        "confusion_matrix": {
+          "tn": 549,
+          "fp": 62,
+          "fn": 31,
+          "tp": 24
+        }
+      },
+      "test": {
+        "threshold": 0.3864152431488037,
+        "n": 648,
+        "n_positive": 46,
+        "n_negative": 602,
+        "average_precision": 0.3750531518562093,
+        "roc_auc": 0.8646179401993356,
+        "balanced_accuracy": 0.701827242524917,
+        "f1": 0.36220472440944884,
+        "precision": 0.2839506172839506,
+        "recall": 0.5,
+        "confusion_matrix": {
+          "tn": 544,
+          "fp": 58,
+          "fn": 23,
+          "tp": 23
+        }
+      }
+    }
+  },
+  "selected_model": "random_forest",
+  "selected_threshold": 0.1275,
+  "shap_model": "random_forest"
+}

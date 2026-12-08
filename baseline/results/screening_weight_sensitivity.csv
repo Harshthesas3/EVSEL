@@ -1,0 +1,5 @@
+scheme,weights,spearman_rho_vs_base,kendall_tau_vs_base,top3_overlap_with_base,n_scored
+base,endocrine=0.35; teratogen=0.35; bcf=0.20; cyp_inhibition=0.10,1.0,1.0,3,7
+endocrine_heavy,endocrine=0.55; teratogen=0.25; bcf=0.10; cyp_inhibition=0.10,1.0,1.0,3,7
+teratogen_heavy,endocrine=0.25; teratogen=0.55; bcf=0.10; cyp_inhibition=0.10,0.9642857142857145,0.9047619047619049,3,7
+equal,endocrine=0.25; teratogen=0.25; bcf=0.25; cyp_inhibition=0.25,0.9642857142857145,0.9047619047619049,3,7

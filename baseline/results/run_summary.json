@@ -1,0 +1,374 @@
+{
+  "generated_utc": "2026-12-04T05:32:38.987413+00:00",
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "rdkit": "2026.09.3",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "teratogen_screen": "0.1.0"
+  },
+  "command": "C:\\Project\\EVSEL\\.venv\\Scripts\\teratogen-screen train --seed 42 --shap-samples 120",
+  "data": {
+    "source_file": "data\\raw\\tox21.csv.gz",
+    "source_sha256": "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360",
+    "input_rows": 7831,
+    "input_columns": [
+      "NR-AR",
+      "NR-AR-LBD",
+      "NR-AhR",
+      "NR-Aromatase",
+      "NR-ER",
+      "NR-ER-LBD",
+      "NR-PPAR-gamma",
+      "SR-ARE",
+      "SR-ATAD5",
+      "SR-HSE",
+      "SR-MMP",
+      "SR-p53",
+      "mol_id",
+      "smiles"
+    ],
+    "invalid_smiles_rows": 9,
+    "unique_compounds": 7587,
+    "duplicate_rows_removed": 235,
+    "duplicate_groups_with_conflicting_labels": {
+      "NR-AR": 8,
+      "NR-AR-LBD": 4,
+      "NR-AhR": 11,
+      "NR-Aromatase": 2,
+      "NR-ER": 22,
+      "NR-ER-LBD": 5,
+      "NR-PPAR-gamma": 2,
+      "SR-ARE": 19,
+      "SR-ATAD5": 5,
+      "SR-HSE": 12,
+      "SR-MMP": 8,
+      "SR-p53": 4
+    },
+    "label_definition": {
+      "NR-AR": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "NR-AR-LBD": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "NR-AhR": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "NR-Aromatase": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "NR-ER": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "NR-ER-LBD": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "NR-PPAR-gamma": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "SR-ARE": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "SR-ATAD5": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "SR-HSE": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "SR-MMP": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured",
+      "SR-p53": "Tox21 in-vitro assay activity: 1=active, 0=inactive; blank/NaN=not measured"
+    },
+    "missing_labels": {
+      "NR-AR": 568,
+      "NR-AR-LBD": 1040,
+      "NR-AhR": 1250,
+      "NR-Aromatase": 1960,
+      "NR-ER": 1592,
+      "NR-ER-LBD": 845,
+      "NR-PPAR-gamma": 1334,
+      "SR-ARE": 1937,
+      "SR-ATAD5": 739,
+      "SR-HSE": 1320,
+      "SR-MMP": 1958,
+      "SR-p53": 1018
+    },
+    "label_counts": {
+      "NR-AR": {
+        "active": 299,
+        "inactive": 6720,
+        "missing": 568
+      },
+      "NR-AR-LBD": {
+        "active": 230,
+        "inactive": 6317,
+        "missing": 1040
+      },
+      "NR-AhR": {
+        "active": 750,
+        "inactive": 5587,
+        "missing": 1250
+      },
+      "NR-Aromatase": {
+        "active": 283,
+        "inactive": 5344,
+        "missing": 1960
+      },
+      "NR-ER": {
+        "active": 765,
+        "inactive": 5230,
+        "missing": 1592
+      },
+      "NR-ER-LBD": {
+        "active": 336,
+        "inactive": 6406,
+        "missing": 845
+      },
+      "NR-PPAR-gamma": {
+        "active": 175,
+        "inactive": 6078,
+        "missing": 1334
+      },
+      "SR-ARE": {
+        "active": 898,
+        "inactive": 4752,
+        "missing": 1937
+      },
+      "SR-ATAD5": {
+        "active": 256,
+        "inactive": 6592,
+        "missing": 739
+      },
+      "SR-HSE": {
+        "active": 348,
+        "inactive": 5919,
+        "missing": 1320
+      },
+      "SR-MMP": {
+        "active": 891,
+        "inactive": 4738,
+        "missing": 1958
+      },
+      "SR-p53": {
+        "active": 412,
+        "inactive": 6157,
+        "missing": 1018
+      }
+    },
+    "scaffold_count": 2267,
+    "split_method": "Bemis-Murcko scaffold groups; greedy allocation targeting 70%/15%/15% train/validation/test; seeds scanned for at least 5 positives and 5 negatives per assay per split when possible",
+    "split_counts": {
+      "train": {
+        "compounds": 5655,
+        "scaffolds": 1265,
+        "assays": {
+          "NR-AR": {
+            "active": 174,
+            "inactive": 5087,
+            "missing": 394
+          },
+          "NR-AR-LBD": {
+            "active": 135,
+            "inactive": 4792,
+            "missing": 728
+          },
+          "NR-AhR": {
+            "active": 501,
+            "inactive": 4302,
+            "missing": 852
+          },
+          "NR-Aromatase": {
+            "active": 182,
+            "inactive": 4131,
+            "missing": 1342
+          },
+          "NR-ER": {
+            "active": 531,
+            "inactive": 4036,
+            "missing": 1088
+          },
+          "NR-ER-LBD": {
+            "active": 243,
+            "inactive": 4857,
+            "missing": 555
+          },
+          "NR-PPAR-gamma": {
+            "active": 129,
+            "inactive": 4640,
+            "missing": 886
+          },
+          "SR-ARE": {
+            "active": 621,
+            "inactive": 3700,
+            "missing": 1334
+          },
+          "SR-ATAD5": {
+            "active": 163,
+            "inactive": 4989,
+            "missing": 503
+          },
+          "SR-HSE": {
+            "active": 262,
+            "inactive": 4489,
+            "missing": 904
+          },
+          "SR-MMP": {
+            "active": 606,
+            "inactive": 3697,
+            "missing": 1352
+          },
+          "SR-p53": {
+            "active": 268,
+            "inactive": 4707,
+            "missing": 680
+          }
+        }
+      },
+      "validation": {
+        "compounds": 966,
+        "scaffolds": 557,
+        "assays": {
+          "NR-AR": {
+            "active": 50,
+            "inactive": 826,
+            "missing": 90
+          },
+          "NR-AR-LBD": {
+            "active": 34,
+            "inactive": 757,
+            "missing": 175
+          },
+          "NR-AhR": {
+            "active": 131,
+            "inactive": 638,
+            "missing": 197
+          },
+          "NR-Aromatase": {
+            "active": 55,
+            "inactive": 611,
+            "missing": 300
+          },
+          "NR-ER": {
+            "active": 120,
+            "inactive": 588,
+            "missing": 258
+          },
+          "NR-ER-LBD": {
+            "active": 55,
+            "inactive": 762,
+            "missing": 149
+          },
+          "NR-PPAR-gamma": {
+            "active": 22,
+            "inactive": 706,
+            "missing": 238
+          },
+          "SR-ARE": {
+            "active": 149,
+            "inactive": 516,
+            "missing": 301
+          },
+          "SR-ATAD5": {
+            "active": 55,
+            "inactive": 787,
+            "missing": 124
+          },
+          "SR-HSE": {
+            "active": 48,
+            "inactive": 720,
+            "missing": 198
+          },
+          "SR-MMP": {
+            "active": 153,
+            "inactive": 511,
+            "missing": 302
+          },
+          "SR-p53": {
+            "active": 89,
+            "inactive": 712,
+            "missing": 165
+          }
+        }
+      },
+      "test": {
+        "compounds": 966,
+        "scaffolds": 445,
+        "assays": {
+          "NR-AR": {
+            "active": 75,
+            "inactive": 807,
+            "missing": 84
+          },
+          "NR-AR-LBD": {
+            "active": 61,
+            "inactive": 768,
+            "missing": 137
+          },
+          "NR-AhR": {
+            "active": 118,
+            "inactive": 647,
+            "missing": 201
+          },
+          "NR-Aromatase": {
+            "active": 46,
+            "inactive": 602,
+            "missing": 318
+          },
+          "NR-ER": {
+            "active": 114,
+            "inactive": 606,
+            "missing": 246
+          },
+          "NR-ER-LBD": {
+            "active": 38,
+            "inactive": 787,
+            "missing": 141
+          },
+          "NR-PPAR-gamma": {
+            "active": 24,
+            "inactive": 732,
+            "missing": 210
+          },
+          "SR-ARE": {
+            "active": 128,
+            "inactive": 536,
+            "missing": 302
+          },
+          "SR-ATAD5": {
+            "active": 38,
+            "inactive": 816,
+            "missing": 112
+          },
+          "SR-HSE": {
+            "active": 38,
+            "inactive": 710,
+            "missing": 218
+          },
+          "SR-MMP": {
+            "active": 132,
+            "inactive": 530,
+            "missing": 304
+          },
+          "SR-p53": {
+            "active": 55,
+            "inactive": 738,
+            "missing": 173
+          }
+        }
+      }
+    },
+    "split_scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "assays_used": [
+      "NR-ER",
+      "NR-ER-LBD",
+      "NR-Aromatase"
+    ],
+    "split_seed": 42,
+    "min_positives_any_assay_split": 38,
+    "min_negatives_any_assay_split": 588
+  },
+  "assays": [
+    "NR-ER",
+    "NR-ER-LBD",
+    "NR-Aromatase"
+  ],
+  "shap_status": {
+    "NR-ER": "ok",
+    "NR-ER-LBD": "ok",
+    "NR-Aromatase": "ok"
+  },
+  "selected_models": {
+    "NR-ER": "xgboost",
+    "NR-ER-LBD": "random_forest",
+    "NR-Aromatase": "random_forest"
+  },
+  "guardrail": "Assay activity prediction only; not a teratogenicity, female-specific, pregnancy-risk, or safe-exposure model."
+}

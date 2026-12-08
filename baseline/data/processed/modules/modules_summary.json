@@ -1,0 +1,254 @@
+{
+  "source_files": {
+    "toxcast": "data\\raw\\tdc\\toxcast.csv",
+    "tdc_dir": "data\\raw\\tdc",
+    "bcf": "data\\raw\\opera\\BCF_QR.sdf"
+  },
+  "source_sha256": {
+    "toxcast": "14c392ede82352907e42db35291d8ba998db3b10f074d9497124e44d0329ea5f",
+    "BCF": "b932db3ea71d8ce03515fccf2523f44aac62715ac21122789225d54fb4635f56",
+    "CYP1A2_inhibition": "a18b335832495d4cfa4ecffccf7cdfa12eb08e84b6703aebcc25564e5f21553e",
+    "CYP3A4_inhibition": "4c85a4cea9ffadd36fdd188f96b866d1d8db5d333a6d423172cf4363a585565a",
+    "CYP3A4_substrate": "678341b7e40630a70b4e38b20e22dc73fbd8aff13fdd32cd7f6d702b62b5005e"
+  },
+  "endpoints": {
+    "PR": {
+      "endpoint": "PR",
+      "kind": "binary",
+      "input_rows": 281,
+      "invalid_smiles_rows": 0,
+      "unique_compounds": 279,
+      "duplicate_rows_removed": 2,
+      "duplicate_groups_with_conflicting_labels": 0,
+      "scaffold_count": 141,
+      "split_seed": 42,
+      "min_positives_any_split": 10,
+      "min_negatives_any_split": 29,
+      "min_compounds_any_split": -1,
+      "split_counts": {
+        "train": {
+          "compounds": 178,
+          "scaffolds": 96,
+          "positive": 63,
+          "negative": 115
+        },
+        "validation": {
+          "compounds": 62,
+          "scaffolds": 11,
+          "positive": 13,
+          "negative": 49
+        },
+        "test": {
+          "compounds": 39,
+          "scaffolds": 34,
+          "positive": 10,
+          "negative": 29
+        }
+      },
+      "split_scaffold_overlap": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      }
+    },
+    "TERATOSCORE": {
+      "endpoint": "TERATOSCORE",
+      "kind": "binary",
+      "input_rows": 703,
+      "invalid_smiles_rows": 0,
+      "unique_compounds": 695,
+      "duplicate_rows_removed": 8,
+      "duplicate_groups_with_conflicting_labels": 1,
+      "scaffold_count": 320,
+      "split_seed": 42,
+      "min_positives_any_split": 63,
+      "min_negatives_any_split": 22,
+      "min_compounds_any_split": -1,
+      "split_counts": {
+        "train": {
+          "compounds": 506,
+          "scaffolds": 187,
+          "positive": 342,
+          "negative": 164
+        },
+        "validation": {
+          "compounds": 95,
+          "scaffolds": 62,
+          "positive": 63,
+          "negative": 32
+        },
+        "test": {
+          "compounds": 94,
+          "scaffolds": 71,
+          "positive": 72,
+          "negative": 22
+        }
+      },
+      "split_scaffold_overlap": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      }
+    },
+    "CYP1A2_inhibition": {
+      "endpoint": "CYP1A2_inhibition",
+      "kind": "binary",
+      "input_rows": 12579,
+      "invalid_smiles_rows": 0,
+      "unique_compounds": 12548,
+      "duplicate_rows_removed": 31,
+      "duplicate_groups_with_conflicting_labels": 2,
+      "scaffold_count": 7483,
+      "split_seed": 42,
+      "min_positives_any_split": 875,
+      "min_negatives_any_split": 973,
+      "min_compounds_any_split": -1,
+      "split_counts": {
+        "train": {
+          "compounds": 8782,
+          "scaffolds": 5508,
+          "positive": 4037,
+          "negative": 4745
+        },
+        "validation": {
+          "compounds": 1882,
+          "scaffolds": 1126,
+          "positive": 909,
+          "negative": 973
+        },
+        "test": {
+          "compounds": 1884,
+          "scaffolds": 849,
+          "positive": 875,
+          "negative": 1009
+        }
+      },
+      "split_scaffold_overlap": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      }
+    },
+    "CYP3A4_inhibition": {
+      "endpoint": "CYP3A4_inhibition",
+      "kind": "binary",
+      "input_rows": 12328,
+      "invalid_smiles_rows": 0,
+      "unique_compounds": 12295,
+      "duplicate_rows_removed": 33,
+      "duplicate_groups_with_conflicting_labels": 1,
+      "scaffold_count": 7378,
+      "split_seed": 42,
+      "min_positives_any_split": 639,
+      "min_negatives_any_split": 1021,
+      "min_compounds_any_split": -1,
+      "split_counts": {
+        "train": {
+          "compounds": 8574,
+          "scaffolds": 5336,
+          "positive": 3651,
+          "negative": 4923
+        },
+        "validation": {
+          "compounds": 1884,
+          "scaffolds": 849,
+          "positive": 639,
+          "negative": 1245
+        },
+        "test": {
+          "compounds": 1837,
+          "scaffolds": 1193,
+          "positive": 816,
+          "negative": 1021
+        }
+      },
+      "split_scaffold_overlap": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      }
+    },
+    "CYP3A4_substrate": {
+      "endpoint": "CYP3A4_substrate",
+      "kind": "binary",
+      "input_rows": 670,
+      "invalid_smiles_rows": 0,
+      "unique_compounds": 667,
+      "duplicate_rows_removed": 3,
+      "duplicate_groups_with_conflicting_labels": 0,
+      "scaffold_count": 453,
+      "split_seed": 42,
+      "min_positives_any_split": 42,
+      "min_negatives_any_split": 47,
+      "min_compounds_any_split": -1,
+      "split_counts": {
+        "train": {
+          "compounds": 465,
+          "scaffolds": 337,
+          "positive": 259,
+          "negative": 206
+        },
+        "validation": {
+          "compounds": 100,
+          "scaffolds": 83,
+          "positive": 53,
+          "negative": 47
+        },
+        "test": {
+          "compounds": 102,
+          "scaffolds": 33,
+          "positive": 42,
+          "negative": 60
+        }
+      },
+      "split_scaffold_overlap": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      }
+    },
+    "BCF": {
+      "endpoint": "BCF",
+      "kind": "regression",
+      "input_rows": 625,
+      "invalid_smiles_rows": 0,
+      "unique_compounds": 624,
+      "duplicate_rows_removed": 1,
+      "duplicate_groups_with_conflicting_labels": 0,
+      "scaffold_count": 123,
+      "split_seed": 42,
+      "min_positives_any_split": -1,
+      "min_negatives_any_split": -1,
+      "min_compounds_any_split": 87,
+      "split_counts": {
+        "train": {
+          "compounds": 408,
+          "scaffolds": 59,
+          "label_min": -0.35,
+          "label_max": 5.97,
+          "label_mean": 2.0098366013071893
+        },
+        "validation": {
+          "compounds": 87,
+          "scaffolds": 37,
+          "label_min": 0.26,
+          "label_max": 6.43,
+          "label_mean": 3.033908045977011
+        },
+        "test": {
+          "compounds": 129,
+          "scaffolds": 27,
+          "label_min": -0.3,
+          "label_max": 3.82,
+          "label_mean": 1.2880620155038758
+        }
+      },
+      "split_scaffold_overlap": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      }
+    }
+  },
+  "note": "PR and TERATOSCORE are ToxCast measured assay hits. BCF is measured fish logBCF from OPERA's curated BCF_QR.sdf. CYP endpoints come from TDC Veith/Carbon-Mangels datasets; inhibition and substrate remain separate."
+}

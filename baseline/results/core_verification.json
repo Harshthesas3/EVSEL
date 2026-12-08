@@ -1,0 +1,101 @@
+{
+  "NR-ER": {
+    "model": "xgboost",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.4705487345084979,
+        "stored": 0.4705487345084979
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.6994962654160153,
+        "stored": 0.6994962654160153
+      },
+      "f1": {
+        "recomputed": 0.44805194805194803,
+        "stored": 0.44805194805194803
+      },
+      "precision": {
+        "recomputed": 0.3556701030927835,
+        "stored": 0.3556701030927835
+      },
+      "recall": {
+        "recomputed": 0.6052631578947368,
+        "stored": 0.6052631578947368
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 720
+  },
+  "NR-ER-LBD": {
+    "model": "random_forest",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.4845421946712042,
+        "stored": 0.4845421946712042
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.7522570721594328,
+        "stored": 0.7522570721594328
+      },
+      "f1": {
+        "recomputed": 0.2962962962962963,
+        "stored": 0.2962962962962963
+      },
+      "precision": {
+        "recomputed": 0.1935483870967742,
+        "stored": 0.1935483870967742
+      },
+      "recall": {
+        "recomputed": 0.631578947368421,
+        "stored": 0.631578947368421
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 825
+  },
+  "NR-Aromatase": {
+    "model": "random_forest",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.3285563600128977,
+        "stored": 0.3285563600128977
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.7311136790408782,
+        "stored": 0.7311136790408782
+      },
+      "f1": {
+        "recomputed": 0.3880597014925373,
+        "stored": 0.3880597014925373
+      },
+      "precision": {
+        "recomputed": 0.29545454545454547,
+        "stored": 0.29545454545454547
+      },
+      "recall": {
+        "recomputed": 0.5652173913043478,
+        "stored": 0.5652173913043478
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 648
+  }
+}

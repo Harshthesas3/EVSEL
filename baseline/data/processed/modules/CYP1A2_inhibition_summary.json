@@ -1,0 +1,39 @@
+{
+  "endpoint": "CYP1A2_inhibition",
+  "kind": "binary",
+  "input_rows": 12579,
+  "invalid_smiles_rows": 0,
+  "unique_compounds": 12548,
+  "duplicate_rows_removed": 31,
+  "duplicate_groups_with_conflicting_labels": 2,
+  "scaffold_count": 7483,
+  "split_seed": 42,
+  "min_positives_any_split": 875,
+  "min_negatives_any_split": 973,
+  "min_compounds_any_split": -1,
+  "split_counts": {
+    "train": {
+      "compounds": 8782,
+      "scaffolds": 5508,
+      "positive": 4037,
+      "negative": 4745
+    },
+    "validation": {
+      "compounds": 1882,
+      "scaffolds": 1126,
+      "positive": 909,
+      "negative": 973
+    },
+    "test": {
+      "compounds": 1884,
+      "scaffolds": 849,
+      "positive": 875,
+      "negative": 1009
+    }
+  },
+  "split_scaffold_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  }
+}

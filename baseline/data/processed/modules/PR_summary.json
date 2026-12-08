@@ -1,0 +1,39 @@
+{
+  "endpoint": "PR",
+  "kind": "binary",
+  "input_rows": 281,
+  "invalid_smiles_rows": 0,
+  "unique_compounds": 279,
+  "duplicate_rows_removed": 2,
+  "duplicate_groups_with_conflicting_labels": 0,
+  "scaffold_count": 141,
+  "split_seed": 42,
+  "min_positives_any_split": 10,
+  "min_negatives_any_split": 29,
+  "min_compounds_any_split": -1,
+  "split_counts": {
+    "train": {
+      "compounds": 178,
+      "scaffolds": 96,
+      "positive": 63,
+      "negative": 115
+    },
+    "validation": {
+      "compounds": 62,
+      "scaffolds": 11,
+      "positive": 13,
+      "negative": 49
+    },
+    "test": {
+      "compounds": 39,
+      "scaffolds": 34,
+      "positive": 10,
+      "negative": 29
+    }
+  },
+  "split_scaffold_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  }
+}

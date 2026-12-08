@@ -1,0 +1,39 @@
+{
+  "endpoint": "CYP3A4_inhibition",
+  "kind": "binary",
+  "input_rows": 12328,
+  "invalid_smiles_rows": 0,
+  "unique_compounds": 12295,
+  "duplicate_rows_removed": 33,
+  "duplicate_groups_with_conflicting_labels": 1,
+  "scaffold_count": 7378,
+  "split_seed": 42,
+  "min_positives_any_split": 639,
+  "min_negatives_any_split": 1021,
+  "min_compounds_any_split": -1,
+  "split_counts": {
+    "train": {
+      "compounds": 8574,
+      "scaffolds": 5336,
+      "positive": 3651,
+      "negative": 4923
+    },
+    "validation": {
+      "compounds": 1884,
+      "scaffolds": 849,
+      "positive": 639,
+      "negative": 1245
+    },
+    "test": {
+      "compounds": 1837,
+      "scaffolds": 1193,
+      "positive": 816,
+      "negative": 1021
+    }
+  },
+  "split_scaffold_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  }
+}

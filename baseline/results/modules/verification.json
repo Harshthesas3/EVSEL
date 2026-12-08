@@ -1,0 +1,196 @@
+{
+  "BCF": {
+    "model": "ridge",
+    "task": "regression",
+    "reload_metrics_match": true,
+    "checks": {
+      "r2": {
+        "recomputed": 0.2731132525166966,
+        "stored": 0.2731132525166966
+      },
+      "mae": {
+        "recomputed": 0.7467067752882492,
+        "stored": 0.7467067752882492
+      },
+      "rmse": {
+        "recomputed": 0.906333044075498,
+        "stored": 0.906333044075498
+      },
+      "pearson": {
+        "recomputed": 0.7135586249786414,
+        "stored": 0.7135586249786414
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 129
+  },
+  "CYP1A2_inhibition": {
+    "model": "xgboost",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.9050317836393506,
+        "stored": 0.9050317836393506
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.8395038935296616,
+        "stored": 0.8395038935296616
+      },
+      "f1": {
+        "recomputed": 0.8257309941520468,
+        "stored": 0.8257309941520468
+      },
+      "precision": {
+        "recomputed": 0.8455089820359282,
+        "stored": 0.8455089820359282
+      },
+      "recall": {
+        "recomputed": 0.8068571428571428,
+        "stored": 0.8068571428571428
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 1884
+  },
+  "CYP3A4_inhibition": {
+    "model": "xgboost",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.8646359047622182,
+        "stored": 0.8646359047622182
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.8065916008910909,
+        "stored": 0.8065916008910909
+      },
+      "f1": {
+        "recomputed": 0.7878426698450537,
+        "stored": 0.7878426698450537
+      },
+      "precision": {
+        "recomputed": 0.7668213457076566,
+        "stored": 0.7668213457076566
+      },
+      "recall": {
+        "recomputed": 0.8100490196078431,
+        "stored": 0.8100490196078431
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 1837
+  },
+  "CYP3A4_substrate": {
+    "model": "xgboost",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.5807333116054814,
+        "stored": 0.5807333116054814
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.5952380952380952,
+        "stored": 0.5952380952380952
+      },
+      "f1": {
+        "recomputed": 0.5742574257425742,
+        "stored": 0.5742574257425742
+      },
+      "precision": {
+        "recomputed": 0.4915254237288136,
+        "stored": 0.4915254237288136
+      },
+      "recall": {
+        "recomputed": 0.6904761904761905,
+        "stored": 0.6904761904761905
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 102
+  },
+  "PR": {
+    "model": "logreg",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.3003378525069701,
+        "stored": 0.3003378525069701
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.5448275862068965,
+        "stored": 0.5448275862068965
+      },
+      "f1": {
+        "recomputed": 0.34782608695652173,
+        "stored": 0.34782608695652173
+      },
+      "precision": {
+        "recomputed": 0.3076923076923077,
+        "stored": 0.3076923076923077
+      },
+      "recall": {
+        "recomputed": 0.4,
+        "stored": 0.4
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 39
+  },
+  "TERATOSCORE": {
+    "model": "xgboost",
+    "task": "binary",
+    "reload_metrics_match": true,
+    "checks": {
+      "average_precision": {
+        "recomputed": 0.8776750688432357,
+        "stored": 0.8776750688432357
+      },
+      "balanced_accuracy": {
+        "recomputed": 0.6736111111111112,
+        "stored": 0.6736111111111112
+      },
+      "f1": {
+        "recomputed": 0.8472222222222222,
+        "stored": 0.8472222222222222
+      },
+      "precision": {
+        "recomputed": 0.8472222222222222,
+        "stored": 0.8472222222222222
+      },
+      "recall": {
+        "recomputed": 0.8472222222222222,
+        "stored": 0.8472222222222222
+      }
+    },
+    "scaffold_overlap": {
+      "train__validation": 0,
+      "train__test": 0,
+      "validation__test": 0
+    },
+    "n_test": 94
+  }
+}

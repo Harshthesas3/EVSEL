@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-12-04T06:10:10.274859+00:00",
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "rdkit": "2026.09.3",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "teratogen_screen": "0.1.0"
+  },
+  "command": "C:\\Project\\EVSEL\\.venv\\Scripts\\teratogen-screen train-modules --seed 42 --shap-samples 120",
+  "endpoints": [
+    "PR",
+    "TERATOSCORE",
+    "CYP1A2_inhibition",
+    "CYP3A4_inhibition",
+    "CYP3A4_substrate",
+    "BCF"
+  ],
+  "selected_models": {
+    "PR": "logreg",
+    "TERATOSCORE": "xgboost",
+    "CYP1A2_inhibition": "xgboost",
+    "CYP3A4_inhibition": "xgboost",
+    "CYP3A4_substrate": "xgboost",
+    "BCF": "ridge"
+  },
+  "shap_status": {
+    "PR": "ok",
+    "TERATOSCORE": "ok",
+    "CYP1A2_inhibition": "ok",
+    "CYP3A4_inhibition": "ok",
+    "CYP3A4_substrate": "ok",
+    "BCF": "ok"
+  },
+  "guardrail": "PR and TERATOSCORE are measured ToxCast assay hits; TERATOSCORE is a zebrafish developmental proxy, not human teratogenicity. BCF is measured fish logBCF. CYP inhibition and substrate are separate. None of these outputs is a female-specific risk or safe-exposure claim."
+}

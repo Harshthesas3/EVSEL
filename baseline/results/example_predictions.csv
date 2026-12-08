@@ -1,0 +1,8 @@
+name,smiles,smiles_std,valid_smiles,NR-ER_probability,NR-ER_active,NR-ER_threshold,NR-ER_model,NR-ER-LBD_probability,NR-ER-LBD_active,NR-ER-LBD_threshold,NR-ER-LBD_model,NR-Aromatase_probability,NR-Aromatase_active,NR-Aromatase_threshold,NR-Aromatase_model
+bisphenol_A,CC(C)(c1ccc(O)cc1)c1ccc(O)cc1,CC(C)(c1ccc(O)cc1)c1ccc(O)cc1,True,0.959080159664154,1.0,0.3787975013256073,xgboost,0.955,1.0,0.095,random_forest,0.025,0.0,0.1275,random_forest
+atrazine,CCNc1nc(Cl)nc(NC(C)C)n1,CCNc1nc(Cl)nc(NC(C)C)n1,True,0.1501205861568451,0.0,0.3787975013256073,xgboost,0.02,0.0,0.095,random_forest,0.0425,0.0,0.1275,random_forest
+genistein,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)ccc12,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)ccc12,True,0.9838185906410217,1.0,0.3787975013256073,xgboost,0.7325,1.0,0.095,random_forest,0.3825,1.0,0.1275,random_forest
+tamoxifen,CC/C(=C(\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,CC/C(=C(\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,True,0.5603811144828796,1.0,0.3787975013256073,xgboost,0.2975,1.0,0.095,random_forest,0.1125,0.0,0.1275,random_forest
+thalidomide,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,True,0.2613775134086609,0.0,0.3787975013256073,xgboost,0.005,0.0,0.095,random_forest,0.0625,0.0,0.1275,random_forest
+caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,Cn1c(=O)c2c(ncn2C)n(C)c1=O,True,0.050058845430612564,0.0,0.3787975013256073,xgboost,0.0125,0.0,0.095,random_forest,0.0425,0.0,0.1275,random_forest
+aspirin,CC(=O)Oc1ccccc1C(=O)O,CC(=O)Oc1ccccc1C(=O)O,True,0.13898612558841705,0.0,0.3787975013256073,xgboost,0.0025,0.0,0.095,random_forest,0.004947324810606061,0.0,0.1275,random_forest
