@@ -101,6 +101,10 @@ filter.
 
 ## Clone and run
 
+If you are an AI agent or a developer upgrading the UI, read `AGENTS.md` first:
+it documents the API contract, where the UI lives, the prediction path and the
+guardrails that must not change.
+
 The saved models, processed data and results are committed, so a fresh clone can
 run the demo without retraining:
 
@@ -206,6 +210,7 @@ EL_Phase1_Teratogen_Exclusion_ML.pptx   source deck (read locally)
 deck_text.txt                            extracted slide text
 extract_deck.py                          local PPTX text extractor
 run_demo.bat                             one-click launch for the live demo
+AGENTS.md                                handoff notes for an AI coding agent
 baseline/
   pyproject.toml, requirements.txt
   src/teratogen_screen/
